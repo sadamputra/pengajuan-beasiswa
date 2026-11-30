@@ -17,3 +17,7 @@ feature/pendaftar = branch pengerjaan fitur ini
 
 ## Dokumentasi API
 Lihat API.md
+
+
+## Fitur Pertemuan 14
+POST /api/v1/pendaftar - Pendaftaran pendaftar beasiswa dengan validasi NIM, nama, email, dan cek duplikat NIM.
